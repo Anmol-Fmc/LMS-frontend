@@ -1,0 +1,154 @@
+.cert-page {
+  background: #f9fafc;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+}
+
+.cert-page h2 {
+  color: #1e293b;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.cert-page .subtext {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Stats Cards --- */
+.cert-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  gap: 0.75rem;
+}
+
+.cert-card .icon {
+  font-size: 1.8rem;
+}
+
+.cert-card p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.cert-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+/* --- Tabs --- */
+.cert-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tab-btn {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #e5e7eb;
+  color: #374151;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.tab-btn.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.tab-btn:hover:not(.active) {
+  background: #d1d5db;
+}
+
+/* --- Table --- */
+.cert-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cert-table th,
+.cert-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+.cert-table th {
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+}
+
+.cert-id {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* --- Status Badges --- */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status-badge.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.revoked {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-badge.expired {
+  background: #fef9c3;
+  color: #92400e;
+}
+
+/* --- Actions --- */
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.actions svg:hover {
+  color: #2563eb;
+}
+
+/* --- Empty Table --- */
+.empty-table {
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.95rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}

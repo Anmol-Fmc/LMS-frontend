@@ -1,0 +1,242 @@
+.core-container {
+  padding: 24px;
+  font-family: sans-serif;
+}
+
+.core-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.core-subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.core-tabs {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.core-tab {
+  padding: 10px;
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  color: #444;
+}
+
+.core-tab.active {
+  border-bottom: 3px solid #2d6cdf;
+  color: #2d6cdf;
+}
+
+/* Competency Cards */
+.competency-grid {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.competency-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 18px;
+  width: 32%;
+  border-radius: 10px;
+}
+
+.comp-desc {
+  color: #555;
+  font-size: 14px;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #e5e5e5;
+  height: 6px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+.progress-fill {
+  background: #2d6cdf;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.last-assessed {
+  color: #888;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.status-tag {
+  float: right;
+  color: green;
+  font-weight: bold;
+}
+
+/* Summary */
+.assessment-summary {
+  background: #fff;
+  padding: 24px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.summary-stats {
+  display: flex;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.blue {
+  color: #2d6cdf;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.purple {
+  color: #7a45ff;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.green {
+  color: green;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+
+.core-container {
+  padding: 24px;
+  font-family: sans-serif;
+}
+
+.core-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.core-subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.core-tabs {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.core-tab {
+  padding: 10px;
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  color: #444;
+}
+
+.core-tab.active {
+  border-bottom: 3px solid #2d6cdf;
+  color: #2d6cdf;
+}
+
+/* Competency Cards */
+.competency-grid {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.competency-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 18px;
+  width: 32%;
+  border-radius: 10px;
+}
+
+.comp-desc {
+  color: #555;
+  font-size: 14px;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #e5e5e5;
+  height: 6px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+.progress-fill {
+  background: #2d6cdf;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.last-assessed {
+  color: #888;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.status-tag {
+  float: right;
+  color: green;
+  font-weight: bold;
+}
+
+/* Summary */
+.assessment-summary {
+  background: #fff;
+  padding: 24px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.summary-stats {
+  display: flex;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.blue {
+  color: #2d6cdf;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.purple {
+  color: #7a45ff;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.green {
+  color: green;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+ 

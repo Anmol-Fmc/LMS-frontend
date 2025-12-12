@@ -1,0 +1,227 @@
+.assessments-page {
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f7f8fa;
+  color: #333;
+}
+
+.heading-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.heading-section h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  color: gray;
+  transition: 0.3s;
+}
+
+.tab-btn.active {
+  border-color: #2563eb;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Filter Box */
+.filter-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.filter-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.filter-btn {
+  background: #eee;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn-primary.full {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.btn-primary:hover {
+  background: #1e4ecb;
+}
+
+/* === My Results Tab === */
+.results-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.result-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafc;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.result-card .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-card .icon {
+  font-size: 24px;
+  color: #22c55e;
+}
+
+.result-card .right {
+  text-align: right;
+}
+
+.result-card .score {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2563eb;
+  display: block;
+}
+
+.result-card .status {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* === Analytics Tab === */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.analytic-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.analytic-card h3 {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.big-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.highlight {
+  color: #dc2626;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.small-text {
+  font-size: 13px;
+  color: gray;
+}
+
+.tag {
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* === Forms === */
+.form-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.photo-fields label {
+  display: block;
+  font-size: 14px;
+  color: #555;
+}
+
+.photo-fields input {
+  margin-top: 4px;
+}

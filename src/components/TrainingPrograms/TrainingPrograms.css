@@ -1,0 +1,292 @@
+/* === GENERAL LAYOUT === */
+.training-page {
+  padding: 30px;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding: 28px 32px;
+  margin-top: 25px;
+}
+
+/* === HEADER === */
+.training-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.training-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.training-actions button {
+  margin-left: 10px;
+}
+
+/* === BUTTONS === */
+.btn-blue,
+.btn-purple,
+.btn-api,
+.btn-green,
+.btn-cancel,
+.btn-create-meeting {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+.btn-blue:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.btn-purple {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+.btn-purple:hover {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+}
+
+.btn-green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+.btn-green:hover {
+  background: linear-gradient(135deg, #059669, #047857);
+}
+
+.btn-api {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+.btn-api:hover {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+}
+
+.btn-cancel {
+  background: #e2e8f0;
+  color: #111827;
+}
+.btn-cancel:hover {
+  background: #cbd5e1;
+}
+
+.btn-create-meeting {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+.btn-create-meeting:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+/* === FILTER BUTTONS === */
+.training-filters {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #d1d5db;
+  background: #f1f5f9;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+.filter-btn:hover {
+  background: #e2e8f0;
+}
+.filter-btn.active {
+  background: #3b82f6;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+/* === FORM STYLES (COMMON FOR BOTH FORMS) === */
+.create-meeting-form form,
+.upload-training-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.create-meeting-form input,
+.create-meeting-form textarea,
+.create-meeting-form select,
+.upload-training-form input,
+.upload-training-form textarea,
+.upload-training-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-size: 15px;
+}
+
+.create-meeting-form input:focus,
+.create-meeting-form textarea:focus,
+.create-meeting-form select:focus,
+.upload-training-form input:focus,
+.upload-training-form textarea:focus,
+.upload-training-form select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 4px rgba(99, 102, 241, 0.3);
+  outline: none;
+}
+
+/* === FORM TITLES === */
+.form-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* === TWO COLUMN GRID === */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* === ATTENDEE BLOCK === */
+.attendees-block {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.attendee-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.attendee-row input {
+  flex: 1;
+}
+.remove-att {
+  margin-left: 8px;
+  background: #fee2e2;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+.remove-att:hover {
+  background: #fecaca;
+}
+
+.add-att {
+  background: #dcfce7;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.add-att:hover {
+  background: #bbf7d0;
+}
+
+/* === CHECKBOX INLINE === */
+.checkbox-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+/* === FORM ACTIONS === */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* === ERROR MESSAGE === */
+.error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: -8px;
+}
+
+/* === TABS (UPLOAD FORM) === */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  background: #f1f5f9;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tabs button:hover {
+  background: #e2e8f0;
+}
+
+.tabs .active-tab {
+  background: #6366f1;
+  color: white;
+  border-color: #4f46e5;
+}
+
+/* === MODULE SECTION (FOR COURSE CREATION) === */
+.module-section {
+  margin-top: 15px;
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.module {
+  margin-bottom: 12px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.module h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+/* === TRAINING CONTENT === */
+.training-content {
+  margin-top: 25px;
+}
+
+.training-subtext {
+  font-size: 14px;
+  color: #475569;
+}

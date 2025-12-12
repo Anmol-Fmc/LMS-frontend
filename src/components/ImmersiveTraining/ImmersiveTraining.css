@@ -1,0 +1,63 @@
+.immersive-container {
+  padding: 20px 28px;
+}
+
+.immersive-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 4px;
+}
+
+.immersive-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+/* Tabs */
+.immersive-tabs {
+  display: flex;
+  gap: 60px;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+}
+
+.immersive-tab {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.immersive-tab:hover {
+  color: #111827;
+}
+
+.immersive-tab.active {
+  color: #d53030;
+  font-weight: 600;
+}
+
+.immersive-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #d53030;
+  border-radius: 2px;
+}
+
+/* Content */
+.immersive-content {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #4b5563;
+}
